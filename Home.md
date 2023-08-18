@@ -4,6 +4,7 @@ Here you'll be able to find some logs on my newest project, a Google Drive clone
 
 * [18/08/2023](https://github.com/LBruner/lindrive/wiki/18%E2%80%9008%E2%80%902023)<br>
 * [13/08/2023❗ ](https://github.com/LBruner/lindrive/wiki/13%E2%80%9008%E2%80%902023-Switching-to-ElectronJS-%E2%9D%97)<br>
+* [23/07/2023](https://github.com/LBruner/lindrive/wiki/23%E2%80%9007%E2%80%902032)<br>
 * [14/07/2023](https://github.com/LBruner/lindrive/wiki/14‐07‐2032)<br>
 * [13/07/2023](https://github.com/LBruner/lindrive/wiki/13‐07‐2032)<br>
 * [12/07/2023](https://github.com/LBruner/lindrive/wiki/12‐07‐2032)<br>

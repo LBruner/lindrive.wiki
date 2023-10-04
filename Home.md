@@ -2,6 +2,7 @@
 
 Here you'll be able to find some logs on my newest project, a Google Drive clone for Linux 💭<br>
 
+* [03/10/2023](https://github.com/LBruner/lindrive/wiki/03%E2%80%9010%E2%80%902023)<br>
 * [30/09/2023](https://github.com/LBruner/lindrive/wiki/30%E2%80%9009%E2%80%902023)<br>
 * [24/09/2023](https://github.com/LBruner/lindrive/wiki/24%E2%80%9009%E2%80%902023)<br>
 * [20/08/2023](https://github.com/LBruner/lindrive/wiki/20%E2%80%9008%E2%80%902023)<br>
